@@ -62,7 +62,9 @@ Before contributing, please read the [Contributing Guide](./Contributing.md), wh
 
 Since 2015, more than 150 contributors have participated in HMCL. Thank you for your hard work!
 
-<img src="https://contrib.rocks/image?repo=HMCL-dev/HMCL&max=500&columns=15&anon=0" />
+<a href="https://github.com/OWNER/REPO/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=HMCL-dev/HMCL&columns=12" />
+</a>
 
 ## License
 
